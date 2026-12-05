@@ -1,0 +1,15 @@
+{
+  "name": "REP Workout Tracker",
+  "short_name": "REP",
+  "description": "Personal workout tracker with calendar, set logging, history and CSV backups.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050605",
+  "theme_color": "#050605",
+  "orientation": "portrait",
+  "icons": [
+    {"src": "./icons/rep-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/rep-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
